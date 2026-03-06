@@ -1,0 +1,22 @@
+{
+    "schema_version": "1.0",
+    "repo_id": "co-zoo-mat-divergence",
+    "group": "matrix-space",
+    "category": "bregman-divergence",
+    "label": "Bregman Divergence",
+    "color_accent": "#8957e5",
+    "items": [{
+        "id": "bregman-divergence",
+        "name": "Bregman & LogDet Divergence",
+        "short_description": "Bregman divergences measure mismatch using local geometry of a convex function. The LogDet divergence is the matrix analogue used as the paper's entropy regularizer.",
+        "group": "matrix-space",
+        "category": "bregman-divergence",
+        "tags": ["bregman", "logdet", "divergence", "entropy", "regularizer"],
+        "year_introduced": 1967,
+        "key_paper": "Bregman / Kulis et al.",
+        "complexity": "advanced",
+        "color_accent": "#8957e5",
+        "use_cases": ["Matrix-valued regularization", "Information geometry", "Inertia identification"],
+        "related_items": ["psd-matrices", "log-det-barrier", "capstone"]
+    }]
+}
